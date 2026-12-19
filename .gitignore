@@ -3,6 +3,7 @@ dist/
 dev-dist/
 *.log
 tests/tmp/
-# キャラ画像は著作物なので公開リポジトリに入れない（手元でだけ使う）
-public/assets/
+# キャラ画像は著作物なので公開リポジトリに入れない（手元でだけ使う）。背景はAI生成のオリジナルなので公開する
+public/assets/dolls/
+public/assets/spirits/
 assets-src/
